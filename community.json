@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26T13:16:20.307Z",
+  "generated": "2026-12-26T21:57:02.624Z",
   "windowDays": 7,
   "eventWindowDays": 30,
   "minSamples": 3,
@@ -24,27 +24,22 @@
       {
         "model": "claude-sonnet-5-6",
         "n": 1,
-        "median": 115
+        "median": 105
       },
       {
         "model": "claude-opus-5-6",
         "n": 1,
-        "median": 110
+        "median": 100
       },
       {
         "model": "claude-sonnet-5-5",
         "n": 1,
-        "median": 90
+        "median": 95
       },
       {
         "model": "claude-opus-5-5",
         "n": 1,
         "median": 70
-      },
-      {
-        "model": "gpt-6-luna",
-        "n": 1,
-        "median": 40
       },
       {
         "model": "gpt-6-2-sol",
@@ -55,6 +50,11 @@
         "model": "gpt-6-3-astra",
         "n": 1,
         "median": 30
+      },
+      {
+        "model": "gpt-6-luna",
+        "n": 1,
+        "median": 25
       }
     ],
     "quota": [
@@ -63,7 +63,7 @@
         "plan": "Plus",
         "window": "weekly",
         "n": 1,
-        "medianTokens": 4100000,
+        "medianTokens": 3800000,
         "lowerBound": true
       },
       {
@@ -71,7 +71,7 @@
         "plan": "Plus",
         "window": "5h",
         "n": 1,
-        "medianTokens": 800000,
+        "medianTokens": 730000,
         "lowerBound": true
       }
     ]
