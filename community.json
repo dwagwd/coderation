@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-28T06:47:43.280Z",
+  "generated": "2026-12-28T22:34:43.823Z",
   "windowDays": 7,
   "eventWindowDays": 30,
   "minSamples": 3,
   "totals": {
-    "reports": 76,
+    "reports": 79,
     "reporters": 1,
     "established": 1,
     "rejected": 1
@@ -42,11 +42,6 @@
         "median": 75
       },
       {
-        "model": "gpt-6-2-sol",
-        "n": 1,
-        "median": 40
-      },
-      {
         "model": "gpt-6-luna",
         "n": 1,
         "median": 35
@@ -71,7 +66,7 @@
         "plan": "Plus",
         "window": "5h",
         "n": 1,
-        "medianTokens": 730000,
+        "medianTokens": 790000,
         "lowerBound": true
       }
     ]
