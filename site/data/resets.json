@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-12-27",
+  "lastReviewed": "2026-12-28",
   "note": "Usage-limit resets announced by vendors. 'at' is the UTC time of the announcing or confirming post, decoded from the X post ID; the moment each account was reset can differ. official = the vendor's own post, cross-checked; tracker = only third-party trackers report it.",
   "trackers": [
     {
@@ -25,14 +25,28 @@
   ],
   "resets": [
     {
+      "at": "2026-12-28T00:04:56Z",
+      "provider": "chatgpt",
+      "product": "Codex",
+      "kind": "full",
+      "confidence": "official",
+      "text": {
+        "en": "Third holiday reset, promised a day earlier: Tibo posted that it was triggered at 00:00 UTC on 28 Dec (4pm PT 27 Dec) and takes 10–15 minutes to show. The post hints at the reset without using the word; plans were not named.",
+        "zh": "第三次假期重置（前一天已預告）：Tibo 發文表示已於 UTC 12/28 00:00（太平洋時間 12/27 下午 4 點）觸發，約需 10–15 分鐘才會顯現。貼文只是暗示，未直接寫出「重置」，也未說明適用方案。"
+      },
+      "source": "https://x.com/thsottiaux/status/2137338978378641753",
+      "timeKnown": true,
+      "sourceHandle": "@thsottiaux"
+    },
+    {
       "at": "2026-12-27T01:21:52Z",
       "provider": "chatgpt",
       "product": "Codex",
       "kind": "full",
       "confidence": "official",
       "text": {
-        "en": "Second holiday reset: Tibo posted that the Plus reset had been stuck but is now done. A further reset is promised by 00:00 UTC on 28 Dec (4pm PT 27 Dec) and is not confirmed yet. Other plans were not named.",
-        "zh": "第二次假期重置：Tibo 發文表示 Plus 的重置一度卡住，現已完成。另預告再一次重置，最遲 UTC 12/28 00:00（太平洋時間 12/27 下午 4 點）前到位，尚未確認完成。未提及其他方案。"
+        "en": "Second holiday reset: Tibo posted that the Plus reset had been stuck but is now done. A third reset was promised for 27 Dec and is listed separately. Other plans were not named.",
+        "zh": "第二次假期重置：Tibo 發文表示 Plus 的重置一度卡住，現已完成。另預告 12/27 進行第三次重置，已另列一筆。未提及其他方案。"
       },
       "source": "https://x.com/thsottiaux/status/2136995950824673692",
       "timeKnown": true,
