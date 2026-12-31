@@ -1,5 +1,5 @@
 {
-  "lastReviewed": "2026-12-30",
+  "lastReviewed": "2026-12-31",
   "note": "Usage-limit resets announced by vendors. 'at' is the UTC time of the announcing or confirming post, decoded from the X post ID; the moment each account was reset can differ. official = the vendor's own post, cross-checked; tracker = only third-party trackers report it.",
   "trackers": [
     {
@@ -24,6 +24,20 @@
     }
   ],
   "resets": [
+    {
+      "at": "2026-12-30T01:37:03Z",
+      "provider": "chatgpt",
+      "product": "Codex",
+      "kind": "full",
+      "confidence": "official",
+      "text": {
+        "en": "Last of the holiday resets for now: Tibo posted at 01:37 UTC on 30 Dec that it was under way and would reach accounts by 6pm PT (02:00 UTC). It had been promised a day earlier. We found no completion post, and plans were not named.",
+        "zh": "假期重置暫告一段落：Tibo 於 UTC 12/30 01:37 發文，表示重置已開始，最遲於太平洋時間下午 6 點（UTC 02:00）生效；前一天已預告。未見確認完成的貼文，也未說明適用方案。"
+      },
+      "source": "https://x.com/thsottiaux/status/2138086935554113935",
+      "timeKnown": true,
+      "sourceHandle": "@thsottiaux"
+    },
     {
       "at": "2026-12-28T23:03:48Z",
       "provider": "chatgpt",
