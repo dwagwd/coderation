@@ -1,6 +1,30 @@
 {
-  "lastReviewed": "2026-12-31",
+  "lastReviewed": "2027-01-01",
   "changes": [
+    {
+      "date": "2026-12-31",
+      "provider": "grok",
+      "kind": "price",
+      "direction": "neutral",
+      "text": {
+        "en": "Grok API: Grok 5 Beta now appears on xAI's pricing page at $2 in / $6 out per 1M tokens, half price during the beta ($1 / $3). Only selected enterprise teams have access. 31 Dec is the models page's last-updated date, not a stated launch date.",
+        "zh": "Grok API：xAI 價格頁已列出 Grok 5 Beta，定價為每百萬 tokens 輸入 $2／輸出 $6，測試期間半價（$1／$3）。僅開放給特定企業團隊。12/31 為模型頁標示的最後更新日，並非官方公布的推出日。"
+      },
+      "confidence": "official",
+      "source": "https://docs.x.ai/docs/pricing"
+    },
+    {
+      "date": "2026-12-28",
+      "provider": "gemini",
+      "kind": "quota",
+      "direction": "up",
+      "text": {
+        "en": "Antigravity: Gemini quota was reset again for all users, announced 28 Dec at 21:11 UTC, four days after the first holiday reset. The weekly refresh time does not move.",
+        "zh": "Antigravity：Google 於 UTC 12/28 21:11 宣布再次為所有用戶重置 Gemini 額度，距首次假期重置四天。每週重置時間不變。"
+      },
+      "confidence": "official",
+      "source": "https://x.com/_mohansolo/status/2137657618319728735"
+    },
     {
       "date": "2026-12-24",
       "provider": "gemini",

@@ -1,28 +1,28 @@
 {
-  "lastReviewed": "2026-12-31",
+  "lastReviewed": "2027-01-01",
   "sources": {
     "anthropic": {
       "name": "Claude API pricing",
       "url": "https://platform.claude.com/docs/en/about-claude/pricing",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "covers": "Claude API prices, including prompt-caching reads and 5-minute writes"
     },
     "google": {
       "name": "Gemini API pricing",
       "url": "https://aistudio.google.com/docs/pricing",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "covers": "Gemini API prices (≤200k prompt bracket), including implicit context-caching reads"
     },
     "xai": {
       "name": "xAI models & pricing",
       "url": "https://docs.x.ai/docs/pricing",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "covers": "Grok API prices (<200k prompt bracket), including cached input"
     },
     "openai": {
       "name": "OpenAI API pricing",
       "url": "https://developers.openai.com/api/docs/pricing",
-      "checked": "2026-12-31",
+      "checked": "2027-01-01",
       "covers": "GPT API prices (Standard tier, up to 272K input tokens), including cached input"
     }
   },
@@ -205,14 +205,14 @@
       "id": "gemini-3-8-flash",
       "name": "Gemini 3.8 Flash",
       "provider": "gemini",
-      "input": 0.75,
-      "output": 3.75,
-      "cacheRead": 0.075,
+      "input": 1.5,
+      "output": 7.5,
+      "cacheRead": 0.15,
       "context": "1M",
       "priceSrc": "google",
       "priceNote": {
-        "en": "Doubles to $1.50 / $7.50 on 2027-01-01",
-        "zh": "2027-01-01 起加倍為 $1.50 / $7.50"
+        "en": "Was $0.75 / $3.75 until 2026-12-31",
+        "zh": "2026-12-31 前為 $0.75 / $3.75"
       }
     },
     {
@@ -251,5 +251,5 @@
       "priceSrc": "openai"
     }
   ],
-  "pricesChanged": "2026-12-23"
+  "pricesChanged": "2027-01-01"
 }
